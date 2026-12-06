@@ -9,11 +9,13 @@ Running this program prints one line about 2027. The prediction
 flips the one ritual where humans still prove themselves to machines:
 the CAPTCHA. The joke is not that the test gets harder — it is that
 the human gets less sure, and hesitates. One image, no explanation.
+Final polish: "still human" — one word that carries the whole doubt;
+by 2027 being human is no longer the default, it is the claim under test.
 """
 
 LINE = (
-    "In 2027, the CAPTCHA will ask you to prove you're human — and "
-    "for the first time, you'll hesitate."
+    "In 2027, the CAPTCHA will ask you to prove you're still human "
+    "— and for the first time, you'll hesitate."
 )
 
 
